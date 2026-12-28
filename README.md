@@ -13,9 +13,19 @@ To send us your icons:
 
 Icons should follow this format:
 
-- PNG format with alpha transparent background.
+- PNG format with an alpha transparent background.
 - 512x512px size.
 - `<engine>-<game>.png` filename (use the IDs in the TOC).
+
+## Icon Guidelines
+
+When designing or preparing a new icon:
+
+- **Subject**: Focus on a recognizable element from the game, such as a main character, iconic item, or clean title logo, rather than cropping a raw rectangular screenshot.
+- **Readability**: Keep details clear when scaled down in the launcher, taskbar, or Discord Rich Presence.
+- **Light and dark backgrounds**: Test your icon against both white and black backgrounds to make sure light or dark edges and text stay visible (for example, adding a thin contrasting outline or edge highlight around dark text).
+- **Drop shadows**: Avoid adding heavy outer drop shadows to the PNG itself, since the ScummVM screenshots page already applies CSS drop shadows to icons.
+- **Source material**: Do not copy third-party icons (such as unmodified GOG icons) or copyrighted box art verbatim; derive icons cleanly from in-game artwork, title screens, or original vector/pixel work with proper transparency.
 
 Commits should follow this message format in order to comply with our standards:
 
