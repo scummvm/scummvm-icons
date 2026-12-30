@@ -24,8 +24,8 @@ When designing or preparing a new icon:
 - **Subject**: Focus on a recognizable element from the game, such as a main character, iconic item, or clean title logo, rather than cropping a raw rectangular screenshot.
 - **Scalability**: Keep details clear at all sizes supported by the ScummVM launcher, including smaller sizes also used by the taskbar and Discord Rich Presence.
 - **Background contrast**: Ensure light and dark edges and text stay visible against both white and black backgrounds (this can be accomplished by adding a thin contrasting outline or edge highlight around dark text).
-- **Avoid drop shadows**: Avoid adding heavy outer drop shadows to the PNG itself, since the ScummVM screenshots page already applies CSS drop shadows to icons.
-- **Avoid unmodified source material**: Do not copy third-party icons (such as unmodified GOG icons) or copyrighted box art verbatim; derive icons cleanly from in-game artwork, title screens, or original vector/pixel work with proper transparency.
+- **No drop shadows**: Avoid adding heavy outer drop shadows to the PNG itself, since the ScummVM screenshots page already applies CSS drop shadows to icons.
+- **No unmodified source material**: Do not copy third-party icons (such as unmodified GOG icons) or copyrighted box art verbatim; derive icons cleanly from in-game artwork, title screens, or original vector/pixel work with proper transparency.
 
 Commits should follow this message format in order to comply with our standards:
 
